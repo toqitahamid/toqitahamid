@@ -141,10 +141,10 @@
     <g font-size="13">
       <text y="142"><tspan x="470" fill="#0550ae">repos</tspan><tspan x="580" fill="#1f2328" id="repos_data">108</tspan></text>
       <text y="164"><tspan x="470" fill="#0550ae">stars</tspan><tspan x="580" fill="#1f2328" id="stars_data">16</tspan></text>
-      <text y="186"><tspan x="470" fill="#0550ae">commits</tspan><tspan x="580" fill="#1f2328" id="commits_data">8,721</tspan></text>
+      <text y="186"><tspan x="470" fill="#0550ae">commits</tspan><tspan x="580" fill="#1f2328" id="commits_data">8,723</tspan></text>
       <text y="208"><tspan x="470" fill="#0550ae">followers</tspan><tspan x="580" fill="#1f2328" id="followers_data">40</tspan></text>
-      <text y="238"><tspan x="470" fill="#0550ae">lines of code</tspan><tspan x="580" fill="#1f2328" id="loc_data">13,779,434</tspan></text>
-      <text y="258"><tspan x="470" fill="#656d76">( </tspan><tspan fill="#1a7f37" id="loc_add_data">16,312,003++</tspan><tspan fill="#656d76">,  </tspan><tspan fill="#cf222e" id="loc_del_data">2,532,569--</tspan><tspan fill="#656d76"> )</tspan></text>
+      <text y="238"><tspan x="470" fill="#0550ae">lines of code</tspan><tspan x="580" fill="#1f2328" id="loc_data">13,779,446</tspan></text>
+      <text y="258"><tspan x="470" fill="#656d76">( </tspan><tspan fill="#1a7f37" id="loc_add_data">16,312,030++</tspan><tspan fill="#656d76">,  </tspan><tspan fill="#cf222e" id="loc_del_data">2,532,584--</tspan><tspan fill="#656d76"> )</tspan></text>
     </g>
   </g>
 
